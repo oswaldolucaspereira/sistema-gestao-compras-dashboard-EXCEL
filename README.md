@@ -24,6 +24,7 @@ Prazo de entrega (em dias)
 Status da compra
 
 Base estruturada para permitir análises automatizadas e cruzamento de informações.
+
  3- ORGANIZAÇÃO DE FORNECEDORES
  ID FORNECEDORES
  NOME FORNECEDOR
